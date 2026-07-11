@@ -99,5 +99,10 @@ Currently learning:
 - Artificial Intelligence
 
 ---
+## 🚀 Future Improvements
+
+- Perform sentiment analysis on movie descriptions.
+- Build an interactive dashboard using Plotly or Power BI.
+- Develop a recommendation system based on genres and ratings.
 
 ⭐ If you found this project interesting, feel free to explore the notebook and share your feedback!
